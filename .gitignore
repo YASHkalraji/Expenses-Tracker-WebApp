@@ -31,3 +31,17 @@ build/
 
 ### VS Code ###
 .vscode/
+
+# Ignore MySQL data
+mysql-data/
+
+# Maven target
+target/
+
+# IDE files
+*.iml
+.idea/
+*.log
+
+# OS files
+.DS_Store
